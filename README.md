@@ -3,6 +3,21 @@
 Yeh ek simple rule-based offline chatbot hai. Iske liye API key, internet ya kisi
 extra Python package ki zaroorat nahi hai.
 
+## Demo
+
+```text
+==================================================
+Dost AI: Namaste! Main ek free offline chatbot hoon.
+Baat band karne ke liye 'bye' likhiye.
+==================================================
+Aap: hello
+Dost AI: Namaste! Aaj main aapki kya help kar sakta hoon?
+Aap: mera naam Vishapal hai
+Dost AI: Aapse milkar khushi hui, Vishapal!
+Aap: calculate 25 * 4
+Dost AI: Jawab: 100
+```
+
 ## Features
 
 - Hindi/Hinglish mein basic conversation
@@ -37,16 +52,24 @@ Chat band karne ke liye `bye` likhein.
 python -m unittest -v
 ```
 
-## Example
+## Project Structure
 
 ```text
-Aap: hello
-Dost AI: Namaste! Aaj main aapki kya help kar sakta hoon?
-Aap: mera naam Vishal hai
-Dost AI: Aapse milkar khushi hui, Vishal!
-Aap: calculate 25 * 4
-Dost AI: Jawab: 100
+free-python-chatbot/
+|-- chatbot.py          # Main chatbot
+|-- test_chatbot.py     # Automated tests
+|-- requirements.txt    # Dependency information
+|-- .gitignore
+`-- README.md
 ```
+
+## Future Improvements
+
+- Desktop graphical interface add karna
+- Voice input aur output support
+- Aur zyada questions aur responses add karna
+- Conversation history save karna
+- Weather aur news jaise useful commands add karna
 
 ## Note
 
